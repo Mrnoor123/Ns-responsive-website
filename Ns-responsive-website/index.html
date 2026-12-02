@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Ns — a premium digital studio crafting fast, responsive and beautiful web experiences.">
+  <meta name="theme-color" content="#0a0a0c">
+  <title>Ns — Premium Digital Studio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ============ HEADER / NAV ============ -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="logo" href="#top" aria-label="Ns home">N<span>s</span></a>
+
+      <button class="nav-toggle" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle menu">
+        <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+      </button>
+
+      <nav id="primary-nav" class="primary-nav" aria-label="Primary">
+        <ul>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#work">Work</a></li>
+          <li><a href="#process">Process</a></li>
+          <li><a href="#pricing">Pricing</a></li>
+          <li><a href="#contact" class="btn btn-sm">Let's talk</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <p class="eyebrow">Digital Studio · Est. 2026</p>
+          <h1 id="hero-title">We design websites that feel <em>effortlessly</em> premium.</h1>
+          <p class="lead">Ns crafts fast, accessible and fully responsive experiences that look flawless on every screen — from a 320px phone to a 4K desktop.</p>
+          <div class="hero-actions">
+            <a href="#work" class="btn">View our work</a>
+            <a href="#contact" class="btn btn-ghost">Start a project</a>
+          </div>
+        </div>
+
+        <figure class="hero-visual reveal" aria-label="Abstract device preview">
+          <div class="device device-desktop">
+            <div class="device-bar"><i></i><i></i><i></i></div>
+            <div class="device-screen"><span class="line l1"></span><span class="line l2"></span><span class="line l3"></span><span class="block"></span></div>
+          </div>
+          <div class="device device-phone">
+            <div class="device-screen"><span class="line l1"></span><span class="line l2"></span><span class="block"></span></div>
+          </div>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ============ STATS ============ -->
+    <section class="stats" aria-label="Key numbers">
+      <div class="container stats-grid">
+        <div><strong>120+</strong><span>Projects shipped</span></div>
+        <div><strong>98%</strong><span>Client satisfaction</span></div>
+        <div><strong>100</strong><span>Lighthouse score</span></div>
+        <div><strong>24/7</strong><span>Support</span></div>
+      </div>
+    </section>
+
+    <!-- ============ SERVICES ============ -->
+    <section class="section" id="services" aria-labelledby="services-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">What we do</p>
+          <h2 id="services-title">Services built for modern brands</h2>
+          <p class="lead">Every project is mobile-first, accessible and engineered for performance.</p>
+        </header>
+
+        <div class="cards">
+          <article class="card reveal">
+            <div class="icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg>
+            </div>
+            <h3>Responsive Web Design</h3>
+            <p>Fluid grids, flexible images and smart breakpoints that adapt to any viewport.</p>
+          </article>
+          <article class="card reveal">
+            <div class="icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M12 3l9 5-9 5-9-5 9-5z"/><path d="M3 13l9 5 9-5"/></svg>
+            </div>
+            <h3>Brand &amp; UI Design</h3>
+            <p>Refined visual systems with typography and colour that make your brand memorable.</p>
+          </article>
+          <article class="card reveal">
+            <div class="icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></svg>
+            </div>
+            <h3>Frontend Development</h3>
+            <p>Clean semantic HTML, efficient CSS and lightweight JavaScript — no bloat.</p>
+          </article>
+          <article class="card reveal">
+            <div class="icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M13 2L4 14h7l-1 8 9-12h-7l1-8z"/></svg>
+            </div>
+            <h3>Performance &amp; SEO</h3>
+            <p>Lightning-fast load times and search-friendly structure to help you get found.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ WORK ============ -->
+    <section class="section section-alt" id="work" aria-labelledby="work-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">Selected work</p>
+          <h2 id="work-title">Projects that speak for themselves</h2>
+        </header>
+
+        <div class="work-grid">
+          <figure class="work-item work-wide reveal">
+            <div class="art art-1" role="img" aria-label="Aurum finance dashboard concept"></div>
+            <figcaption><h3>Aurum</h3><p>Fintech dashboard</p></figcaption>
+          </figure>
+          <figure class="work-item reveal">
+            <div class="art art-2" role="img" aria-label="Verdant eco store concept"></div>
+            <figcaption><h3>Verdant</h3><p>E-commerce</p></figcaption>
+          </figure>
+          <figure class="work-item reveal">
+            <div class="art art-3" role="img" aria-label="Lumen photography portfolio concept"></div>
+            <figcaption><h3>Lumen</h3><p>Photography portfolio</p></figcaption>
+          </figure>
+          <figure class="work-item work-wide reveal">
+            <div class="art art-4" role="img" aria-label="Orbit SaaS landing page concept"></div>
+            <figcaption><h3>Orbit</h3><p>SaaS landing page</p></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROCESS ============ -->
+    <section class="section" id="process" aria-labelledby="process-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">How we work</p>
+          <h2 id="process-title">A clear, four-step process</h2>
+        </header>
+        <ol class="steps">
+          <li class="reveal"><span class="step-no">01</span><h3>Discover</h3><p>We learn your goals, audience and constraints.</p></li>
+          <li class="reveal"><span class="step-no">02</span><h3>Design</h3><p>Wireframes and visuals planned mobile-first.</p></li>
+          <li class="reveal"><span class="step-no">03</span><h3>Develop</h3><p>Semantic code, media queries and thorough testing.</p></li>
+          <li class="reveal"><span class="step-no">04</span><h3>Deliver</h3><p>Launch, measure and keep improving.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ TESTIMONIAL ============ -->
+    <section class="section section-alt" aria-labelledby="quote-title">
+      <div class="container narrow">
+        <h2 id="quote-title" class="sr-only">Client testimonial</h2>
+        <blockquote class="quote reveal">
+          <p>“Ns delivered a site that looks stunning on every device. Our mobile conversions jumped within weeks.”</p>
+          <footer>— Riya Sharma, Founder at Verdant</footer>
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- ============ PRICING ============ -->
+    <section class="section" id="pricing" aria-labelledby="pricing-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">Pricing</p>
+          <h2 id="pricing-title">Simple plans, premium results</h2>
+        </header>
+        <div class="pricing">
+          <article class="plan reveal">
+            <h3>Starter</h3>
+            <p class="price">₹24,999</p>
+            <ul>
+              <li>Single-page website</li>
+              <li>Fully responsive</li>
+              <li>Basic SEO</li>
+            </ul>
+            <a href="#contact" class="btn btn-ghost">Choose Starter</a>
+          </article>
+          <article class="plan plan-featured reveal">
+            <span class="badge">Most popular</span>
+            <h3>Pro</h3>
+            <p class="price">₹59,999</p>
+            <ul>
+              <li>Up to 6 pages</li>
+              <li>Custom UI design</li>
+              <li>Performance tuning</li>
+              <li>Priority support</li>
+            </ul>
+            <a href="#contact" class="btn">Choose Pro</a>
+          </article>
+          <article class="plan reveal">
+            <h3>Elite</h3>
+            <p class="price">Custom</p>
+            <ul>
+              <li>Unlimited pages</li>
+              <li>Brand system</li>
+              <li>Dedicated manager</li>
+            </ul>
+            <a href="#contact" class="btn btn-ghost">Contact us</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section section-alt" id="contact" aria-labelledby="contact-title">
+      <div class="container contact-grid">
+        <div class="reveal">
+          <p class="eyebrow">Contact</p>
+          <h2 id="contact-title">Let's build something remarkable.</h2>
+          <p class="lead">Tell us about your project and we'll reply within one business day.</p>
+          <address>
+            <a href="mailto:hello@ns.studio">hello@ns.studio</a><br>
+            <a href="tel:+910000000000">+91 00000 00000</a>
+          </address>
+        </div>
+
+        <form class="form reveal" action="#" method="post" novalidate>
+          <div class="field">
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" autocomplete="name" required>
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" autocomplete="email" required>
+          </div>
+          <div class="field">
+            <label for="msg">Project details</label>
+            <textarea id="msg" name="message" rows="4" required></textarea>
+          </div>
+          <button class="btn" type="submit">Send message</button>
+          <p class="form-note" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="logo" href="#top" aria-label="Back to top">N<span>s</span></a>
+      <p>&copy; 2026 Ns Studio. All rights reserved.</p>
+      <ul class="footer-links">
+        <li><a href="#services">Services</a></li>
+        <li><a href="#work">Work</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
